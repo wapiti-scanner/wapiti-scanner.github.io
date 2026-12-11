@@ -239,8 +239,10 @@
     </ul>
 
     <p>Wapiti is a command-line application.<br/>
-        Here is <a href="example.txt">an example of output</a> against a vulnerable web application.<br/>
-        You may find some useful information in the <a
+        The <a href="https://github.com/wapiti-scanner/wapiti/wiki">wiki</a> explains how to use it, from a
+        <a href="https://github.com/wapiti-scanner/wapiti/wiki/Basic-usage">first scan</a> to
+        <a href="https://github.com/wapiti-scanner/wapiti/wiki/HTTP-and-Web-Form-authentication">authenticated scans</a>.<br/>
+        You may also find some useful information in the <a
                 href="https://github.com/wapiti-scanner/wapiti/blob/master/README.rst">README</a>
         and the <a href="https://github.com/wapiti-scanner/wapiti/blob/master/INSTALL.md">INSTALL</a> files.<br/>
         Have any questions ? You may find answers in the <a
@@ -260,13 +262,12 @@
               [--scope {url,page,folder,subdomain,domain,punk}]
               [-m MODULES_LIST] [--list-modules] [-l LEVEL] [-p PROXY_URL]
               [--tor] [--mitm-port PORT] [--headless {no,hidden,visible,both}]
-              [--wait TIME] [-a CREDENTIALS] [--auth-user USERNAME]
-              [--auth-password PASSWORD] [--auth-method {basic,digest,ntlm}]
-              [--form-cred CREDENTIALS] [--form-user USERNAME]
+              [--wait TIME] [--auth-user USERNAME] [--auth-password PASSWORD]
+              [--auth-method {basic,digest,ntlm}] [--form-user USERNAME]
               [--form-password PASSWORD] [--form-url URL] [--form-data DATA]
-              [--form-enctype DATA] [--form-script FILENAME] [-c COOKIE_FILE]
-              [-sf SIDE_FILE] [-C COOKIE_VALUE] [--jwt JWT]
-              [--drop-set-cookie] [--skip-crawl] [--resume-crawl]
+              [--form-enctype DATA] [--form-script FILENAME] [-sf SIDE_FILE]
+              [--browser-login [URL]] [-c COOKIE_FILE] [-C COOKIE_VALUE]
+              [--jwt JWT] [--drop-set-cookie] [--skip-crawl] [--resume-crawl]
               [--flush-attacks] [--flush-session] [--store-session PATH]
               [--store-config PATH] [-s URL] [-x URL] [-r PARAMETER]
               [--skip PARAMETER] [-d DEPTH] [--max-links-per-page MAX]
@@ -298,8 +299,6 @@
     <p>Wapiti also comes with a utility to fetch cookies from websites called wapiti-getcookie. The corresponding
         manpage is <a href="https://github.com/wapiti-scanner/wapiti/blob/master/doc/wapiti-getcookie.ronn">here</a>.
     </p>
-    <br/>
-    <p>Need help? Check out the <a href="https://github.com/wapiti-scanner/wapiti/wiki">wiki</a></p>
     <br/>
     <h2>Licensing</h2>
     <p>Wapiti is released under the <a href="https://www.gnu.org/licenses/gpl-2.0.html">GNU General Public License
